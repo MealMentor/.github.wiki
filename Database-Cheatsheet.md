@@ -1,0 +1,1 @@
+As we are using PostgreSQL in our project this wiki contains instructions for creating and maintaining databases and debugging issues.
